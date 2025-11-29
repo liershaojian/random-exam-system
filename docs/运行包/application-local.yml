@@ -6,7 +6,7 @@ spring:
     active: dev
   main:
     allow-bean-definition-overriding: true
-  # 数据库配置
+  # 数据库配置可以改一下密码
   datasource:
     type: com.alibaba.druid.pool.DruidDataSource
     driver-class-name: com.mysql.cj.jdbc.Driver
